@@ -64,7 +64,7 @@ print("Prepared kernels:", list(models))
 # Prepared kernels: ['linear', 'rbf']
 # ```
 #
-# เตรียม Pipeline ไว้สองแบบแล้ว ขั้นนี้ยังไม่ได้ฝึกโมเดล จึงยังไม่มีแนวแบ่งคลาสหรือคะแนน Accuracy
+# เตรียม Pipeline สองแบบไว้แล้ว ยังไม่ได้ฝึก
 #
 # </details>
 #
@@ -244,8 +244,7 @@ print("Saved:", (out / "boundary.png").resolve())
 # Saved: <โฟลเดอร์ที่ Notebook ทำงาน>/outputs/08-support-vector-machines/boundary.png
 # ```
 #
-# ส่วน `<โฟลเดอร์ที่ Notebook ทำงาน>` จะแสดงเป็นเส้นทางจริงในเครื่องที่รัน
-#
+
 # </details>
 #
 # **อ่านโค้ด**
