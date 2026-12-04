@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="298" viewBox="0 0 720 298" role="img" aria-labelledby="title">
+<title id="title">ออเดอร์ 4.5 กม. ต้นที่ 1 ทาย 50 บาท ต้นที่ 2 ทาย 70 บาท ค่าเฉลี่ย 60 บาท</title>
+<rect width="720" height="298" rx="14" fill="#f1f6fb"/>
+<g text-anchor="middle" font-family="Tahoma, sans-serif" fill="#142d45">
+<text x="360" y="35" font-size="23" font-weight="bold">ออเดอร์ใหม่ · 4.5 กม.</text>
+<path d="M360 45V53H185V66 M360 53H535V66 M185 188V205H360V221 M535 188V205H360" fill="none" stroke="#476b83" stroke-width="3"/>
+<rect x="25" y="66" width="320" height="122" rx="10" fill="#ffffff" stroke="#19639b"/>
+<rect x="375" y="66" width="320" height="122" rx="10" fill="#ffffff" stroke="#19639b"/>
+<g font-size="20" font-weight="bold"><text x="185" y="98">ต้นที่ 1 · 4.5 ≤ 6</text><text x="535" y="98">ต้นที่ 2 · 4.5 ≤ 7</text></g>
+<g font-size="19"><text x="185" y="133">ใบซ้ายมี B และ A</text><text x="535" y="133">ใบซ้ายมี C และ B</text><text x="185" y="166">(60 + 40) / 2 = 50 บาท</text><text x="535" y="166">(80 + 60) / 2 = 70 บาท</text></g>
+<rect x="125" y="221" width="470" height="55" rx="10" fill="#15587a"/>
+<text x="360" y="257" fill="white" font-size="22" font-weight="bold">Forest · (50 + 70) / 2 = 60 บาท</text>
+</g></svg>

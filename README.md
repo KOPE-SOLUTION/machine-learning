@@ -90,6 +90,7 @@ Mojo เป็นบทเสริมหลังเรียน Python ML แ�
 
 ## เอกสารเสริม
 
+- [EP9 เสริม · Random Forest Regression ทำนายค่าขนส่งอย่างไร?](supplements/09-random-forest-regression/README.md)
 - [เริ่มเรียนจาก README แล้วก๊อปโค้ดไป Jupyter/Colab](docs/start-here.md)
 - [เริ่มต้น Ubuntu WSL, ย้ายโฟลเดอร์ และข้อควรรู้เรื่อง GPU](docs/wsl.md)
 - [การติดตั้งเพิ่มเติมสำหรับเครื่องใหม่](docs/setup.md)
